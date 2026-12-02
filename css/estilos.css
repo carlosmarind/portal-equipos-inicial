@@ -1,0 +1,12 @@
+body {
+  font-family: sans-serif;
+  color: #1c2940;
+  background: #f2f5fa;
+  margin: 2rem;
+}
+main {
+  max-width: 48rem;
+  padding: 2rem;
+  background: white;
+}
+h1 { color: #174f80; }
